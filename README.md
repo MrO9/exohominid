@@ -8,11 +8,13 @@ Department of Mechanical Engineering, University of Texas at Dallas
 **Can the wiring of a human cortical microcircuit serve as the recurrent core of a robot controller?**
 We took subgraphs of the H01 human temporal-cortex connectome, used each as the fixed recurrent network of a reservoir, and let a trained linear readout add small corrections to the open-loop gait of a simulated DARwIn-OP that pushes a box. Matched controls (degree-preserving shuffles, random graphs, a standard echo-state network, sign policies, a memoryless readout and a constant correction) tell us what the wiring contributes.
 
-[Project page](https://MrO9.github.io/exohominid) · [Portfolio](https://sites.google.com/view/jude-robotics-researcher/) · Paper (bioRxiv, coming soon) · [Project log](LOG.md) · [Reproduce](docs/REPRODUCE.md)
+[Project page](https://MrO9.github.io/exohominid) · [Portfolio](https://sites.google.com/view/jude-robotics-researcher/) · [Paper (SSRN)](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7746698) · [Video](https://youtu.be/a5UUmT8iXlA) · [Project log](LOG.md) · [Reproduce](docs/REPRODUCE.md)
 
 ![From human cortical wiring to a robot controller](paper/figs/fig_overview.png)
 
 ## Videos
+
+A figure-by-figure walkthrough of the paper: [watch the explainer on YouTube](https://youtu.be/a5UUmT8iXlA).
 
 Screen recordings from Webots (full-quality MP4s are in [`docs/assets/vid/`](docs/assets/vid/) and on the [project page](https://MrO9.github.io/exohominid#videos)).
 
@@ -96,7 +98,9 @@ Code: MIT (see `LICENSE`). Data: H01 was released by Shapson-Coe et al. (Harvard
   author = {Onyenze, Jude},
   title  = {ExoHominid: A Human Connectome-Structured Reservoir Policy for Robot Learning},
   year   = {2026},
-  note   = {Preprint in preparation. Code: https://github.com/MrO9/exohominid}
+  howpublished = {SSRN preprint},
+  url    = {https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7746698},
+  note   = {Code: https://github.com/MrO9/exohominid. Video: https://youtu.be/a5UUmT8iXlA}
 }
 ```
 
