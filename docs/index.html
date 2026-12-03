@@ -86,11 +86,12 @@ summary{cursor:pointer;font-weight:600}
   <p class="affil">Department of Mechanical Engineering, University of Texas at Dallas</p>
   <p style="margin:12px 0 0"><img src="assets/img/utd_logo.png" alt="The University of Texas at Dallas seal" style="height:72px;width:72px;display:inline-block;border:0;border-radius:0;background:none"></p>
   <div class="links">
-    <span class="btn off" title="Preprint to be posted on bioRxiv">Paper (bioRxiv, coming soon)</span>
+    <a class="btn" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7746698">Paper (SSRN)</a>
+    <a class="btn alt" href="https://youtu.be/a5UUmT8iXlA">Video</a>
     <a class="btn alt" href="https://github.com/MrO9/exohominid">Code</a>
     <a class="btn alt" href="https://sites.google.com/view/jude-robotics-researcher/">Portfolio</a>
     <a class="btn alt" href="#results">Results</a>
-    <a class="btn alt" href="#videos">Videos</a>
+    <a class="btn alt" href="#videos">Recordings</a>
     <a class="btn alt" href="#reproduce">Reproduce</a>
     <a class="btn alt" href="#bibtex">BibTeX</a>
   </div>
@@ -98,6 +99,14 @@ summary{cursor:pointer;font-weight:600}
 
 <section class="first">
   <figure class="plain"><img src="assets/img/fig_overview.png" alt="A human head with a brain wiring map above it, an arrow to a robot head with a 300-neuron subgraph above it"><figcaption>From human cortical wiring to a robot controller: a connected region of 300 neurons from the H01 connectome becomes the fixed recurrent core (a reservoir) of the controller of a simulated humanoid. Blue circles: excitatory; orange triangles: inhibitory; grey diamonds: sign unknown. Robot and head drawings are original schematics.</figcaption></figure>
+</section>
+
+<section id="explainer">
+  <h2>Explainer video</h2>
+  <p>A short walkthrough of the paper, figure by figure. <a href="https://youtu.be/a5UUmT8iXlA">Watch on YouTube</a>.</p>
+  <div style="position:relative;width:100%;max-width:960px;aspect-ratio:16/9;margin:12px auto;border-radius:10px;overflow:hidden;box-shadow:0 2px 14px rgba(0,0,0,.15)">
+    <iframe src="https://www.youtube-nocookie.com/embed/a5UUmT8iXlA" title="ExoHominid explainer video" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+  </div>
 </section>
 
 <section id="abstract">
@@ -223,7 +232,9 @@ cd exohominid
   author = {Onyenze, Jude},
   title  = {ExoHominid: A Human Connectome-Structured Reservoir Policy for Robot Learning},
   year   = {2026},
-  note   = {Preprint in preparation. Code: https://github.com/MrO9/exohominid}
+  howpublished = {SSRN preprint},
+  url    = {https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7746698},
+  note   = {Code: https://github.com/MrO9/exohominid. Video: https://youtu.be/a5UUmT8iXlA}
 }</code></pre>
 </section>
 
